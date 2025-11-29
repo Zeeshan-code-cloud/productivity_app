@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">untitled</string>
+
+    <!-- ✅ Add this -->
+    <string name="accessibility_service_description">
+        Focus Mode Accessibility Service helps block distracting apps and keep you productive.
+    </string>
+</resources>
